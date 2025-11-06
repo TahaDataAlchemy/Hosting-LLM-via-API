@@ -1,0 +1,27 @@
+{"level": "INFO", "time": "2025-11-05T00:36:56Z", "msg": "FastCrate logger initialized", "module": "logger"}
+{"level": "INFO", "time": "2025-11-05T00:37:04Z", "msg": "FastCrate logger initialized", "module": "logger"}
+{"level": "INFO", "time": "2025-11-05T00:38:39Z", "msg": "POST - /api/v1/LLM/generate - 0.00 s 🚀", "module": "middleware"}
+{"level": "INFO", "time": "2025-11-05T00:38:56Z", "msg": "POST - /api/v1/LLM/generate - 0.00 s 🚀", "module": "middleware"}
+{"level": "INFO", "time": "2025-11-05T00:40:45Z", "msg": "FastCrate logger initialized", "module": "logger"}
+{"level": "INFO", "time": "2025-11-05T00:41:38Z", "msg": "FastCrate logger initialized", "module": "logger"}
+{"level": "INFO", "time": "2025-11-05T00:42:44Z", "msg": "FastCrate logger initialized", "module": "logger"}
+{"level": "INFO", "time": "2025-11-05T00:43:10Z", "msg": "FastCrate logger initialized", "module": "logger"}
+{"level": "INFO", "time": "2025-11-05T00:46:03Z", "msg": "FastCrate logger initialized", "module": "logger"}
+{"level": "INFO", "time": "2025-11-05T00:48:16Z", "msg": "FastCrate logger initialized", "module": "logger"}
+{"level": "INFO", "time": "2025-11-05T00:48:27Z", "msg": "FastCrate logger initialized", "module": "logger"}
+{"level": "INFO", "time": "2025-11-05T00:48:54Z", "msg": "POST - /api/v1/LLM/generate - 22.32 s 🚀", "module": "middleware"}
+{"level": "INFO", "time": "2025-11-05T00:50:32Z", "msg": "FastCrate logger initialized", "module": "logger"}
+{"level": "INFO", "time": "2025-11-05T00:50:43Z", "msg": "POST - /api/v1/LLM/generate - 9.35 s 🚀", "module": "middleware"}
+{"level": "INFO", "time": "2025-11-05T01:08:05Z", "msg": "FastCrate logger initialized", "module": "logger"}
+{"level": "INFO", "time": "2025-11-05T01:09:57Z", "msg": "POST - /api/v1/LLM/generate - 26.05 s 🚀", "module": "middleware"}
+{"level": "INFO", "time": "2025-11-05T01:10:51Z", "msg": "POST - /api/v1/LLM/generate - 4.87 s 🚀", "module": "middleware"}
+{"level": "INFO", "time": "2025-11-05T01:11:11Z", "msg": "GET - /api/v1/LLM/generate - 0.00 s 🚀", "module": "middleware"}
+{"level": "INFO", "time": "2025-11-05T01:12:46Z", "msg": "GET - /api/v1/LLM/generate - 0.00 s 🚀", "module": "middleware"}
+{"level": "INFO", "time": "2025-11-05T01:13:03Z", "msg": "POST - /api/v1/LLM/generate - 8.79 s 🚀", "module": "middleware"}
+{"level": "INFO", "time": "2025-11-05T01:32:05Z", "msg": "FastCrate logger initialized", "module": "logger"}
+{"level": "INFO", "time": "2025-11-05T01:35:49Z", "msg": "POST - /api/v1/LLM/generate - 12.02 s 🚀", "module": "middleware"}
+{"level": "INFO", "time": "2025-11-05T01:36:48Z", "msg": "FastCrate logger initialized", "module": "logger"}
+{"level": "INFO", "time": "2025-11-05T01:37:06Z", "msg": "POST - /api/v1/LLM/generate - 10.43 s 🚀", "module": "middleware"}
+{"level": "INFO", "time": "2025-11-05T01:37:28Z", "msg": "FastCrate logger initialized", "module": "logger"}
+{"level": "INFO", "time": "2025-11-05T01:38:35Z", "msg": "FastCrate logger initialized", "module": "logger"}
+{"level": "INFO", "time": "2025-11-05T01:39:37Z", "msg": "POST - /api/v1/LLM/generate - 56.94 s 🚀", "module": "middleware"}
